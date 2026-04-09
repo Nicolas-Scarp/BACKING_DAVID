@@ -1,17 +1,19 @@
-def um():
+def one():
     while True:
-        num=input("Digite um número: ")
+        num=input("Enter a number: ")
         try:
             num=int(num)
             if num > 0:
                 break
             else:
-                print("Digite um número positivo!")
+                print("Enter a positive number!")
                 continue
         except:
             if num == "exit":
                 exit()
             else:
-                print("Não Digite Strings nem Floats!")
+                print("Do not type Strings or Floats!")
                 continue
 
+def two():
+    print("Wait, bro, stay calm, feature #1 is still under development.")
