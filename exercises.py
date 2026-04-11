@@ -1,11 +1,11 @@
 import Aura_Farm
 
 function = {
-    "one":Aura_Farm.one,
-    "two":Aura_Farm.two
+    "1":Aura_Farm.one,
+    "2":Aura_Farm.two
 }
 
-func=input("Which function do you want to run?? ").lower()
+func=input("Which function do you want to run?? ")
 
 choice=function.get(func)
 
